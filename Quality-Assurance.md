@@ -6,7 +6,7 @@
 * In software, a Definition of Done may be: “Done means coded to standards, reviewed, implemented with unit Test-Driven Development (TDD), tested with 100 percent test automation, integrated and documented.”
 * It ensure's team members know what they have to deliver and outlines a quality for the product being delivered.
 
-# 2.0 Qaulity Model (ISO Software Quality Product Model)
+# 2.0 Quality Model (ISO Software Quality Product Model)
 * ISO/IEC 9126 Software engineering - product quality was an international standard for the evaluation of software quality. It has now been replaced by ISO/IEC 25010
 * creates a common understanding of project's objective and goals by defining project priorities and converting priorities (Authentication) into measurable values (User able to authenticate against a Microsoft user account)
 ## 2.1 Standards   
